@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           /* background-color: rgb(194, 196, 194);*/
+           font-family: 'Inter', sans-serif;
+            margin:0px;
+        }
+
+        #navbar{
+            background:white;
+            position:sticky;
+            top: 0px;
+            
+            margin:0px;
+            border:1px solid black;
+            margin-bottom:0px;
+            padding-top:7px ;
+            box-sizing: border-box;
+            
+        }
+        #navbar p{
+            display: inline-block;
+           
+        }
+        
+        #d2 ul{
+          margin-right:13em;
+          display:flex;
+            justify-content: flex-end;
+        }
+
+        
+
+        #navbar ul li{
+            display: inline-block;
+            padding:15px;
+        }
+
+        .qlinks{
+            text-decoration: none;
+            padding: 10px;
+            font-size: 1em;
+            border-radius: 50px;
+            color: #1f1f1f;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+
+        }
+
+        .qlinks:hover{
+           /* color: whitesmoke;
+            background-color:#4a90e2 ; */
+            
+            color:#4a90e2;
+    transform: translateY(-2px);
+        }
+
+        
+        #hero{
+            padding:0px 70px;
+            width:100%;
+            height:88vh;
+            border:1px solid black;
+            box-sizing: border-box;
+            background-color:#F7F7F5 ;
+            display:flex;
+            align-items: center;
+            
+        }
+        .content{
+            width:55%;
+            
+            
+            display: inline-block;
+            margin:1px;
+            margin-bottom:20px;
+        }
+
+        .content a{
+            text-decoration: none;
+            padding:12px 28px;
+            background-color:#4a90e2;
+            color: white;
+            border-radius: 40px;
+            
+        }
+
+        .content h1{
+            font-size: 60px;
+            line-height: 1.2;
+            margin:0px;
+        }
+
+        .content p{
+            font-size: 25px;
+            margin-top:30px;
+            margin-bottom: 40px;
+        }
+
+        .content a:hover{
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+            background-color:#3a7bd5;
+        }
+        .image{
+            width: 40%;
+            height:85vh;
+            
+            display:inline-block;
+            justify-content: center;
+        
+            
+        }
+
+        .image img{
+            width:390px;
+            height:390px;
+            margin-top:23%;
+            margin-left:15%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .image img:hover{
+            transform: scale(1.05);
+        }
+        
+        #d1,#d2{
+            display:inline-block;
+        }
+
+        #d1{
+            width:20%;
+        }
+
+        #d1 h1{
+            margin-left:10px;
+        }
+
+        #d2{
+            width:79%;
+        }
+
+        #aboutme{
+            width:100%;
+            height:70vh;
+            border:1px solid black;
+        }
+
+        #aboutme h1{
+            padding:30px;
+            font-size:55px;
+            text-align:center;
+        }
+
+        #aboutme #d3{
+            display: flex;
+            flex-wrap:wrap ;
+            align-items:center;
+            justify-content: space-evenly;
+        }
+
+        .abmecard{
+            width:200px;
+            margin:10px;
+            height:20vh;
+            border:1px solid black;
+            text-align:center;
+            padding:20px;
+            background-color:#eff3f9;
+            border-radius:16px;
+        }
+
+        .abmecard p{
+            font-size:17px;
+        }
+
+        #skills{
+            width:100%;
+            height:75vh;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content:space-evenly;
+        }
+
+        .skill{
+            box-sizing: border-box;
+            width:30%;
+            height:15vh;
+            margin-bottom:20px;
+            margin-left:20px;
+            margin-right:20px;
+            border:1px solid black;
+            padding:10px;
+
+        }
+
+        #d5{
+            margin:10px;
+            text-align:center;
+        }
+
+        #project{
+            width: 100%;
+            height:75vh;
+            border:1px solid black;
+            
+        }
+
+        #project h1{
+            text-align: center;
+        }
+
+        #prosum{
+            width:100%;
+            height:60vh;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #project img{
+            width:480px;
+            height:250px;
+            margin:10px;
+        }  
+
+        #footer{
+            width:100%;
+            height:40vh;
+        }
+
+        #p1{
+            width:29%;
+            height:50vh;
+            display: inline-block;
+        }
+
+        #p2{
+            width:60%;
+            font-size: 22px;
+        }
+
+        #hero #m{
+            display:none;
+            
+        }
+
+        #project p{
+            margin-bottom: 150px;
+            margin-left:10px;
+        }
+
+        @media screen and (max-width:800px) {
+            #navbar ul{
+                display: none;
+            }
+            #hero{
+                flex-direction: column;
+                height:75vh;
+            }
+            #hero .content{
+                display:none;
+            }
+
+            #hero .image{
+                display:flex;
+                padding-left:2%; 
+            }
+
+            #hero #m{
+                padding-bottom:20px ;
+                display:block;
+                width:100%;
+                text-align: center;
+            }
+
+            #aboutme{
+                height:110vh;
+            }
+            .skill{
+                width:110px;
+                height: 150px;
+            }
+            #skills{
+                height: 80vh;
+            }
+
+            #project{
+                height: 80vh;
+            }
+
+            
+
+            #project img{
+                height: 200px;
+                margin-top:-19px;
+                margin-left:-90px;
+                width:350px;
+            }
+
+            #p1{
+                height:35vh;
+            }
+
+            #project #p2{
+                padding-left:-80px;
+                margin-top:-100px;
+                margin-right:0px;
+                width:800px;
+            }
+
+        }
+    </style>
+    
+</head>
+<body>
+
+    <!--navbar-->
+    <div id="navbar"> 
+        <div id="d1">
+            <h1>Samyukta</h1>
+        </div>
+    
+      <div id="d2">
+       <ul type="none">
+        <li><a href="#hero" class="qlinks">Home</a></li>
+        <li><a href="#aboutme" class="qlinks">About me</a></li>
+        <li><a href="#d5" class="qlinks">Skills</a></li>
+        <li><a href="#project" class="qlinks">Project</a></li>
+        <!--<li><a href="" class="qlinks">Contact me</a></li>-->
+       </ul>
+     </div>
+       
+    </div>
+
+    <!--hero sec-->
+    <div id="hero">
+
+        <div class="content">
+            <h1>Hi There,
+            <br> I'm <span class="highlight">C.Sai Samyukta</span></h1>
+            <p>CSE Student at SV govt polytechnic college</p>
+            <a href="">About me</a>
+        </div>
+
+        <div class="image">
+           <img src="sam.jpeg"></div>
+        
+        <h1 id="m">Hi There<br>I'm C.Sai Samyukta</h1>
+    </div>
+
+
+    <div id="aboutme">
+        <h1>About me</h1>
+
+        <div id="d3">
+
+            <div class="abmecard">
+                <h2>Who I Am</h2>
+                <p>I am Samyukta,a CSE diploma passionate about learning new skills and exploring technologies. </p>
+            </div>
+            <div class="abmecard">
+                <h2>Experience</h2>
+                <p> I'm in my Diploma final year doing my apprenticeship in Thoughtworks technologies. </p>
+            </div>
+            <div class="abmecard">
+                <h2>My Goal</h2>
+                <p>My goal is to become a skilled developer and create impactful digital experiences </p>
+            </div>
+        </div>
+    </div>
+    <div id="d5">
+    <h1>Skills</h1>
+
+    <div id="skills">
+        
+        <div class="skill"><h1>🧱</h1>HTML</div>
+        <div class="skill"><h1>🎨</h1>CSS</div>
+        <div class="skill"><h1>⚡</h1>JavaScript</div>
+        <div class="skill"><h1>🐘</h1>pHp</div>
+         <div class="skill"><h1>🔧</h1>C</div>
+        <div class="skill"><h1>☕</h1>Java</div>
+        <div class="skill"><h1>🐍</h1>Python</div>
+        <div class="skill"><h1>🗄️</h1>SQL</div>
+        <div class="skill"><h1>🤖</h1>Android Programming</div>
+    </div>
+    </div>
+
+    <div id="project">
+        <h1>Project</h1><div id="prosum">
+        <div id="p1"><img src="pro.png"></div>
+        <div id="p2"> <p>I have developed E-Waste Converto as my final year project with the co-ordination of my team.<br> 
+        A desktop-first web platform for e-waste management<br>
+
+        Targets individual users, collectors, and recycling companies<br>
+
+        Points/rewards system to incentivize proper disposal<br>
+
+        Separate dashboards: User / Collector / Recycler / Admin<br>
+
+        Awareness + education section<br>
+
+        MVP built with HTML ,CSS ,JavaScript, pHp <br></p>
+        </div></div>
+    </div>
+
+    <div id="footer">
+        <div id="f1">
+
+        </div>
+        <div id="f2">
+
+        </div>
+    </div>
+</body>
+</html>
