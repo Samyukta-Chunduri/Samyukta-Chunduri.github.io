@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="in">
+    <button id="addtask" onclick="addtask()">add task</button>
+    <ul id="listoftasks">
+
+    </ul>
+    <script>
+        
+        function addtask()
+        {
+            let nli=document.createElement("li");
+
+            let tasko=document.createElement("h3");
+            tasko.innerText=document.getElementById("in").value;
+            
+            let doneundo=document.createElement("button");
+            doneundo.innerHTML="done";
+            doneundo.addEventListener("click",function(){
+                if(doneundo.innerHTML==="done")
+            {
+                doneundo.innerHTML="undo"
+                delet.disabled=false;
+                //delet.opacity=0;
+                tasko.style.textDecoration="line-through";
+            }
+            else
+            {
+                delet.disabled=true;
+                //delet.opacity=0.5;
+                doneundo.innerHTML="done";
+                tasko.style.textDecoration="none";
+            }
+            });
+
+            let delet=document.createElement("button");
+            delet.innerHTML="delete";
+            delet.disabled=true;
+            //delet.opacity=0.5;
+            delet.addEventListener("click",function(){
+                nli.remove();
+            });
+
+            nli.appendChild(tasko);
+            nli.appendChild(doneundo);
+            nli.appendChild(delet);
+            document.getElementById("listoftasks").appendChild(nli);
+        }
+
+        
+
+        
+    </script>
+</body>
+</html>
